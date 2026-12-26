@@ -1,0 +1,89 @@
+{
+  "companies_analysed": [
+    "Tesla",
+    "Nvidia",
+    "HPE"
+  ],
+  "sentiment_history": {
+    "Tesla": [
+      {
+        "date": "2026-11-22",
+        "headlines_analysed": 5,
+        "scores": [
+          1,
+          -1,
+          0,
+          1,
+          1
+        ],
+        "overall": 0.4
+      },
+      {
+        "date": "2026-11-22",
+        "headlines_analysed": 5,
+        "scores": [
+          -1,
+          -1,
+          0,
+          -1,
+          0
+        ],
+        "overall": -0.6
+      }
+    ],
+    "Nvidia": [
+      {
+        "date": "2026-11-22",
+        "headlines_analysed": 7,
+        "scores": [
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          0
+        ],
+        "overall": -0.57
+      },
+      {
+        "date": "2026-11-22",
+        "headlines_analysed": 5,
+        "scores": [
+          -1,
+          -1,
+          0,
+          -1,
+          -1
+        ],
+        "overall": -0.8
+      },
+      {
+        "date": "2026-12-26",
+        "headlines_analysed": 5,
+        "scores": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "overall": 0.4
+      }
+    ],
+    "HPE": [
+      {
+        "date": "2026-11-22",
+        "headlines_analysed": 5,
+        "scores": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "overall": 0.2
+      }
+    ]
+  }
+}
