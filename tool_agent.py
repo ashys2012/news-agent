@@ -1,10 +1,11 @@
 #tool_agent.py
-import requests
 import json
+
+import requests
+
+from tools.memory_tool import get_trend, recall_company, remember_analysis
 from tools.news_search import search_news
 from tools.sentiment import get_sentiment
-from tools.memory_tool import remember_analysis, recall_company, get_trend
-
 
 OLLAMA_URL = "http://localhost:11434/api/chat"
 MODEL_NAME = "gemma4:latest"
@@ -198,7 +199,7 @@ def run_agent_loop(user_request):
 
             tool_result = run_tool(tool_name, tool_args)
 
-            print(f"  Tool result received")
+            print("  Tool result received")
 
             messages.append(response)
             messages.append({

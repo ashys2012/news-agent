@@ -32,5 +32,8 @@ jobs:
       - name: Install dependencies
         run: uv sync --locked --no-install-project
 
+      - name: Run Ruff
+        run: uv run --no-sync ruff check .
+
       - name: Run unit tests
         run: uv run --no-sync python -m unittest discover -s tests -p "test*.py" -v

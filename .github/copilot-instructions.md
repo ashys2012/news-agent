@@ -39,7 +39,7 @@ In particular, the interactive request asks to save a report, but the tool-enabl
 - There is currently no tracked test suite or configured test framework. Do not claim tests passed or coverage exists unless tests were actually run.
 - When adding tests, isolate filesystem state with temporary directories/files and mock HTTP and LLM calls. Never mutate tracked `memory/memory.json` or generated repository outputs during tests.
 - Do not run the interactive application or module demos as a validation shortcut: they may prompt, access services, or write persistent data.
-- No formatter, linter, or type checker is currently configured. Do not claim one was run unless it is added/configured and actually executed.
+- Ruff linting is configured in CI with `ruff check .`. No formatter or type checker is configured; do not claim either was run unless it is added/configured and actually executed.
 - Before finishing, inspect the Git diff and check that only task-relevant files changed. Report the tests and validation performed, plus anything not run.
 
 ## Integrations, errors, and agent behavior
