@@ -2,8 +2,9 @@
 
 from llm import ask_llm
 from tools.news_search import search_news
-from tools.sentiment import get_sentiment
 from tools.report_writer import save_report
+from tools.sentiment import get_sentiment
+
 
 def run_agent(company_name):
     print(f"\n🤖 Agent starting for: {company_name}")

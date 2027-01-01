@@ -1,7 +1,9 @@
 #tools/news_search.py
-import requests
-import xml.etree.ElementTree as ET
 import re
+import xml.etree.ElementTree as ET
+
+import requests
+
 
 def clean_html(text):
     """Remove HTML tags from text."""

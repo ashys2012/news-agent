@@ -1,8 +1,8 @@
 """Unit tests for Google News RSS search and HTML cleanup."""
 
 import unittest
-from unittest.mock import patch
 import xml.etree.ElementTree as ET
+from unittest.mock import patch
 
 import requests
 

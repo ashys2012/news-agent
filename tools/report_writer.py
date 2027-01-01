@@ -3,6 +3,7 @@
 import os
 from datetime import datetime
 
+
 def save_report(company_name, articles_with_sentiment):
     """
     Takes articles + sentiment results and saves a Markdown report.
